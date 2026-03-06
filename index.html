@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>DOM Lab</title>
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <main class="card">
+    <h1 id="titulo">Panel de Noticias</h1>
+
+    <section class="controls">
+      <button id="btnCambiarTitulo">Cambiar título</button>
+      <button id="btnToggleDestacado">Alternar destacado</button>
+      <button id="btnCambiarImagen">Cambiar imagen</button>
+    </section>
+
+    <article id="nota" class="nota" data-id="A-1001">
+      <h2 class="nota__heading">Nueva actualización del sitio</h2>
+      <p class="nota__texto">Esta nota debe poder actualizarse con JavaScript.</p>
+      <img id="imgNota" alt="Imagen de nota" width="320"
+           src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/HST-SM4.jpeg/640px-HST-SM4.jpeg"/>
+      <p class="muted">ID interno: <span id="idInterno"></span></p>
+    </article>
+
+    <!-- Parte B: Administrador de noticias -->
+    <section class="card admin" style="margin-top:16px;">
+      <h2>Administrador de noticias</h2>
+
+      <form id="formAdd" class="controls" autocomplete="off">
+        <input id="inpTitulo" placeholder="Título" required />
+        <input id="inpTag" placeholder="Etiqueta (ej. UTSJR)" required />
+        <button type="submit">Agregar</button>
+      </form>
+
+      <div class="controls" style="margin-top:8px;">
+        <input id="inpBuscar" placeholder="Buscar por título o etiqueta (filtro local)" />
+        <button id="btnLimpiarFiltro">Limpiar</button>
+      </div>
+
+      <ul id="lista" class="lista" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
